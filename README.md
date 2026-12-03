@@ -14,18 +14,17 @@ Zero expensive radio transmitters required—the drone hosts its own local Wi-Fi
 ---
 
 ## ✨ Key Features & Specifications
-
 * **Microcontroller:** Espressif ESP32-C3 SuperMini (32-bit RISC-V @ 160MHz, Wi-Fi / BLE, ~1.5g)
-* **Attitude Sensor:** GY-521 (MPU-6050 3-Axis Gyroscope + 3-Axis Accelerometer)
+* **Attitude Sensor:** GY-521 (MPU-6050 3-Axis Gyroscope + 3-Axis Accelerometer, I2C @ 400kHz)
 * **Flight Loop Rate:** 200Hz (every 5ms) deterministic PID stabilization loop
-* **Propulsion:** 4x 816 Coreless Brushed DC Motors (8x16mm, ~45,000 RPM) + 55mm Propellers
-* **Motor Drivers:** 4x AO3400 N-Channel Logic-Level MOSFETs (30V, 5.8A continuous)
-* **Power Supply:** 1S 3.7V 600mAh 25C LiPo Battery (~15A continuous discharge)
-* **Brownout Protection:** 220µF Low-ESR Rubycon buffer capacitor across battery rails
-* **Controller Interface:** Zero-install mobile web app with independent multi-touch joysticks and Safety Arm/Disarm switch
+* **Propulsion:** 4x 816 Coreless Brushed DC Motors (8×16mm, ~45,000 RPM) + 55mm Propellers
+* **Motor Drivers:** 4x AO3400 N-Channel Logic-Level MOSFETs (30V, 5.8A) + SS14 Flyback Diodes
+* **Power Supply:** 1S 3.7V 600mAh 25C LiPo Battery (~15A continuous discharge) with Amass XT30U (30A) Connector
+* **Brownout Protection:** 5V DC-DC Step-Up Boost Module (regulated ESP32 power) + 220µF Low-ESR Rubycon Buffer Capacitor
+* **Controller Interface:** Zero-install mobile web cockpit (`192.168.4.1`) with dual multi-touch joysticks, `ARM/DISARM`, `CAL`, `KILL`, and 1s signal-loss failsafe
 * **Total Estimated Weight (AUW):** ~55g – 60g
 * **Thrust-to-Weight Ratio:** ~2.6 : 1 (plenty of punch and authority)
-* **Total Build Cost:** **< ₹1,500 INR (~$18 USD)**
+* **Total Build Cost:** **< ₹1,500 INR (Approx. $18 USD)**
 
 ---
 
