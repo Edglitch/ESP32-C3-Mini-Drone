@@ -18,7 +18,7 @@ Zero expensive radio transmitters required—the drone hosts its own local Wi-Fi
 * **Microcontroller:** Espressif ESP32-C3 SuperMini (32-bit RISC-V @ 160MHz, Wi-Fi / BLE, ~1.5g)
 * **Attitude Sensor:** GY-521 (MPU-6050 3-Axis Gyroscope + 3-Axis Accelerometer)
 * **Flight Loop Rate:** 200Hz (every 5ms) deterministic PID stabilization loop
-* **Propulsion:** 4x 820 Coreless Brushed DC Motors (8x20mm, ~45,000 RPM) + 55mm Propellers
+* **Propulsion:** 4x 816 Coreless Brushed DC Motors (8x16mm, ~45,000 RPM) + 55mm Propellers
 * **Motor Drivers:** 4x AO3400 N-Channel Logic-Level MOSFETs (30V, 5.8A continuous)
 * **Power Supply:** 1S 3.7V 600mAh 25C LiPo Battery (~15A continuous discharge)
 * **Brownout Protection:** 220µF Low-ESR Rubycon buffer capacitor across battery rails
