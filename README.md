@@ -30,21 +30,21 @@ Zero expensive radio transmitters required—the drone hosts its own local Wi-Fi
 ---
 
 ## 💰 Bill of Materials (BOM) & Budget
-
 | Component | Description / Specification | Qty | Approx Cost (INR) |
 | :--- | :--- | :---: | :--- |
-| **ESP32-C3 SuperMini** | RISC-V 160MHz MCU, Type-C, Onboard 3.3V LDO | 1 | ₹250 |
-| **GY-521 (MPU-6050)** | 6-DOF IMU (I2C Bus) | 1 | ₹150 |
-| **820 Coreless Motors** | 8.0 × 20mm Coreless Brushed Motors + 55mm Props | 4 | ₹385 |
+| **ESP32-C3 SuperMini** | RISC-V 160MHz MCU, Type-C, Onboard 3.3V LDO | 1 | ₹255 |
+| **GY-521 (MPU-6050)** | 6-DOF IMU (I2C Bus) | 1 | ₹155 |
+| **816 Coreless Motors** | 8.0 × 16mm Coreless Brushed Motors + 55mm Props | 4 | ₹260 |
 | **AO3400 N-MOSFETs** | 30V 5.8A Logic-level Gate (SOT-23) | 4 | ₹12 |
 | **SS14 Schottky Diodes**| 40V 1A High-speed Flyback Protection (SMA) | 4 | ₹16 |
 | **10kΩ Resistors** | 1206 SMD (Gate Pulldown) | 4 | ₹2 |
 | **Rubycon 220µF Cap** | 10V Ultra-Low ESR Buffer Capacitor | 1 | ₹6 |
-| **1S 600mAh 25C LiPo** | 3.7V High-Discharge LiPo Battery | 1 | ₹349 |
+| **1S 600mAh 25C LiPo** | 3.7V High-Discharge LiPo Battery | 1 | ₹350 |
 | **TP4056 Charger** | 1S LiPo Type-C USB Charging Module | 1 | ₹25 |
+| **Amass XT30U Pair** | 30A Gold-Plated Male + Female Battery Connector | 2 Pair | ₹100 |
+| **5V DC-DC Step-Up** | 1.5V–4.2V to 5V Boost Module (for ESP32-C3) | 1 | ₹36 |
 | **DIY Frame & Wire** | Lightweight 3D printed / balsa frame + perfboard | 1 | ~₹50 |
-| **TOTAL** | | | **Approx.₹1,245($14 USD)+Delivery Charges** |
-
+| **TOTAL** | | | **Approx. ₹1,267 ($14.5 USD) + Delivery Charges** |
 ---
 
 ## 🔌 Circuit Schematic & Pin Mapping
